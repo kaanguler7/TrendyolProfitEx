@@ -1,0 +1,39 @@
+﻿{
+  "version": "2026-01",
+  "rules": [
+    {
+      "label": "Aksesuar/Taki",
+      "keywords": ["aksesuar", "taki", "takı"],
+      "minRate": 0.22,
+      "defaultRate": 0.225,
+      "maxRate": 0.25
+    },
+    {
+      "label": "Ayakkabi/Canta",
+      "keywords": ["ayakkabi", "ayakkabı", "canta", "çanta"],
+      "minRate": 0.21,
+      "defaultRate": 0.22,
+      "maxRate": 0.23
+    },
+    {
+      "label": "Elektronik",
+      "keywords": ["elektronik"],
+      "minRate": 0.10,
+      "defaultRate": 0.12,
+      "maxRate": 0.15
+    },
+    {
+      "label": "Supermarket/Gida",
+      "keywords": ["supermarket", "süpermarket", "gida", "gıda"],
+      "minRate": 0.13,
+      "defaultRate": 0.15,
+      "maxRate": 0.18
+    }
+  ],
+  "fallback": {
+    "label": "Genel",
+    "minRate": 0.15,
+    "defaultRate": 0.20,
+    "maxRate": 0.25
+  }
+}

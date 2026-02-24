@@ -1,0 +1,114 @@
+﻿<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Trendyol Profit Settings</title>
+  <style>
+    :root {
+      --tp-orange: #f27a1a;
+      --tp-text: #1f2937;
+      --tp-border: #e5e7eb;
+      --tp-bg: #ffffff;
+      --tp-muted: #6b7280;
+    }
+    * { box-sizing: border-box; }
+    body {
+      width: 330px;
+      margin: 0;
+      font-family: "Segoe UI", Tahoma, sans-serif;
+      color: var(--tp-text);
+      background: var(--tp-bg);
+    }
+    .header {
+      background: var(--tp-orange);
+      color: #fff;
+      padding: 12px 14px;
+      font-weight: 700;
+      font-size: 14px;
+    }
+    .content { padding: 12px 14px; }
+    .note {
+      margin: 0 0 10px;
+      color: var(--tp-muted);
+      font-size: 12px;
+      line-height: 1.4;
+    }
+    .field { margin-bottom: 10px; }
+    label {
+      display: block;
+      font-size: 12px;
+      margin-bottom: 5px;
+      color: #374151;
+      font-weight: 600;
+    }
+    input {
+      width: 100%;
+      border: 1px solid var(--tp-border);
+      border-radius: 8px;
+      padding: 8px;
+      font-size: 13px;
+      outline: none;
+    }
+    input:focus { border-color: var(--tp-orange); }
+    .actions {
+      display: flex;
+      gap: 8px;
+      margin-top: 12px;
+    }
+    button {
+      flex: 1;
+      border: 0;
+      border-radius: 8px;
+      padding: 9px;
+      cursor: pointer;
+      font-weight: 700;
+      font-size: 12px;
+    }
+    #save-btn {
+      background: var(--tp-orange);
+      color: #fff;
+    }
+    #reset-btn {
+      background: #f3f4f6;
+      color: #111827;
+    }
+    #status {
+      margin-top: 10px;
+      min-height: 16px;
+      font-size: 12px;
+      color: #065f46;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">Trendyol Profit Ayarlari</div>
+  <div class="content">
+    <p class="note">Bu degerler yeni urun acildiginda varsayilan olarak gelir. Urun bazli degerler panelde ayrica saklanir.</p>
+
+    <div class="field">
+      <label for="default-cogs">Varsayilan Cost of goods sold (TL)</label>
+      <input id="default-cogs" type="number" min="0" step="0.01" />
+    </div>
+
+    <div class="field">
+      <label for="default-shipping">Varsayilan Shipping (TL)</label>
+      <input id="default-shipping" type="number" min="0" step="0.01" />
+    </div>
+
+    <div class="field">
+      <label for="default-other">Varsayilan Other Cost (TL)</label>
+      <input id="default-other" type="number" min="0" step="0.01" />
+    </div>
+
+    <div class="actions">
+      <button id="save-btn" type="button">Kaydet</button>
+      <button id="reset-btn" type="button">Sifirla</button>
+    </div>
+
+    <div id="status"></div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

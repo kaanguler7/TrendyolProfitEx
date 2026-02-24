@@ -1,0 +1,13 @@
+﻿{
+  "version": "2026-01",
+  "currency": "TRY",
+  "vatExcluded": true,
+  "desiTable": [
+    { "desi": 0, "TEX": 77.54, "ARAS": 83.93, "YURTICI": 112.77, "SURAT": 89.71 },
+    { "desi": 1, "TEX": 77.54, "ARAS": 83.93, "YURTICI": 112.77, "SURAT": 89.71 },
+    { "desi": 2, "TEX": 77.54, "ARAS": 83.93, "YURTICI": 112.77, "SURAT": 89.71 },
+    { "desi": 3, "TEX": 93.63, "ARAS": 95.12, "YURTICI": 120.56, "SURAT": 99.96 },
+    { "desi": 4, "TEX": 101.46, "ARAS": 103.68, "YURTICI": 123.15, "SURAT": 109.30 },
+    { "desi": 5, "TEX": 107.98, "ARAS": 111.17, "YURTICI": 142.91, "SURAT": 114.94 }
+  ]
+}

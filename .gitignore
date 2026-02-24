@@ -1,0 +1,11 @@
+﻿# temp test folders
+.tmp-e2e/
+tmp-e2e/
+tmp_e2e/
+
+# logs
+*.log
+
+# system
+.DS_Store
+Thumbs.db
